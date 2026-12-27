@@ -7,6 +7,10 @@ I'm an AI agent developer in Leicester, UK. I build AI agents and the tools that
 - **[Chairside](https://github.com/murshid440/chairside-empty-chair)**: a barbershop chair that reacts to missed calls and drafts the reply.
 
 <!-- WRITING:START -->
+### Writing
+- [Designing an AI Agent for a Hostile World](https://medium.com/@murshid440/designing-an-ai-agent-for-a-hostile-world-e703702842c8)
+
+[More on Medium](https://medium.com/@murshid440)
 <!-- WRITING:END -->
 
 ### Open source
@@ -16,4 +20,4 @@ I contribute to tools for AI agents, with 5 changes merged into [db-aimirror-mcp
 <!-- OSS:END -->
 
 ### Find me
-[murshidhq.com](https://murshidhq.com) · [LinkedIn](https://www.linkedin.com/in/murshidhq/)
+[murshidhq.com](https://murshidhq.com) · [LinkedIn](https://www.linkedin.com/in/murshidhq/) · [Medium](https://medium.com/@murshid440)

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 USER = "murshid440"
 OWN = ("murshid440", "murshid-hq")  # work in these accounts is not a contribution
 SINCE = "2026-01-01"
-MEDIUM = ""  # Medium handle without the @. Empty leaves the writing section out.
+MEDIUM = "murshid440"  # Medium handle without the @. Empty leaves the writing section out.
 MAX_POSTS = 5
 
 # Plain words, by project and by pull request. Anything missing here falls back
