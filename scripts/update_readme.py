@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 USER = "murshid440"
 OWN = ("murshid440", "murshid-hq")  # work in these accounts is not a contribution
-SINCE = "2026-01-01"
+SINCE = "2026-01-01"  # older pull requests and posts are left out
 MEDIUM = "murshid440"  # Medium handle without the @. Empty leaves the writing section out.
 MAX_POSTS = 5
 
@@ -123,6 +123,8 @@ def writing(feed):
         if item.find("category") is None or not re.fullmatch(r"https://[\w.-]*medium\.com/[\w@%./-]+", url):
             continue
         day = parsedate_to_datetime(item.findtext("pubDate"))
+        if f"{day:%Y-%m-%d}" < SINCE:
+            continue
         lines.append(f"- [{clean(item.findtext('title'))}]({url}), {day:%b %Y}")
     if not lines:
         raise RuntimeError("no posts in the feed")

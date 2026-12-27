@@ -55,6 +55,11 @@ class WritingTests(unittest.TestCase):
         self.assertIn("- [Post](https://medium.com/@me/post-1), Dec 2026", out)
         self.assertNotIn("A comment", out)
 
+    def test_old_posts_are_left_out(self):
+        old = self.FEED.replace("<channel>", "<channel><item><title>Old</title><link>https://medium.com/@me/old-3</link>"
+                                "<category>x</category><pubDate>Fri, 25 Feb 2022 10:00:00 GMT</pubDate></item>")
+        self.assertNotIn("Old", u.writing(old))
+
     def test_empty_feed_stops(self):
         with self.assertRaises(RuntimeError):
             u.writing("<rss><channel/></rss>")
