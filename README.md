@@ -11,8 +11,6 @@ I'm an AI agent developer in Leicester, UK. I build AI agents and the tools that
 - [Designing an AI Agent for a Hostile World](https://medium.com/@murshid440/designing-an-ai-agent-for-a-hostile-world-e703702842c8), Dec 2026
 - [POC to Production: What Actually Changes When an Agentic System Has to Ship](https://medium.com/@murshid440/poc-to-production-what-actually-changes-when-an-agentic-system-has-to-ship-05ec41edff28), Aug 2026
 - [From SaaS to Self-Hosted: A Production-Grade Accounting Server for $15/Month](https://medium.com/@murshid440/from-saas-to-self-hosted-a-production-grade-accounting-server-for-15-month-5b9884f4e64b), May 2026
-- [Safeguard Your Online Experience with a URL Safety Checker](https://medium.com/@murshid440/safeguard-your-online-experience-with-a-url-safety-checker-f82cfd091820), Apr 2023
-- [Agora Student Ambassador Program Recap 2021](https://medium.com/@murshid440/agora-student-ambassador-program-recap-2021-a63dcfaf433f), Feb 2022
 
 [More on Medium](https://medium.com/@murshid440)
 <!-- WRITING:END -->
