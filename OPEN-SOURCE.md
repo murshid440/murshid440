@@ -7,6 +7,7 @@ Changes I've made to other people's projects. [Back to my profile](https://githu
 ### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
 Lets AI agents query a database safely, read-only by default.
 
+- [Stop CSV exports adding an apostrophe to negative numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/294), December 2026
 - [Hide international phone numbers completely instead of leaving part showing](https://github.com/scalingwolf/db-aimirror-mcp/pull/280), December 2026
 - [Hide Canadian Social Insurance numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/277), December 2026
 - [Hide US Social Security numbers written with dashes](https://github.com/scalingwolf/db-aimirror-mcp/pull/271), December 2026
@@ -17,11 +18,6 @@ Tests the servers that give AI agents their tools for bugs and security holes.
 - [Find leaked secrets even when they are hidden in base64 data](https://github.com/NAMAN-VERMA-02/mcpfuzz/pull/24), December 2026
 
 ## Waiting for review
-
-### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
-Lets AI agents query a database safely, read-only by default.
-
-- [Stop CSV exports adding an apostrophe to negative numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/294)
 
 ### [todoman](https://github.com/pimutils/todoman)
 A to-do list for the command line, built on the standard calendar format.
