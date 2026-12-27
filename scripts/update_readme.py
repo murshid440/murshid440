@@ -89,14 +89,14 @@ def link(repo):
 def summary(prs):
     merged = by_project([p for p in prs if p["merged"]])
     if not merged:
-        return "[What I'm contributing to](OPEN-SOURCE.md)"
+        return f"[What I'm contributing to](https://github.com/{USER}/{USER}/blob/main/OPEN-SOURCE.md)"
     names = [link(repo) for repo in list(merged)[:3]]
     if len(merged) > 3:
         names.append("others")
     listed = names[0] if len(names) == 1 else ", ".join(names[:-1]) + " and " + names[-1]
     count = sum(map(len, merged.values()))
     return (f"I contribute to tools for AI agents, with {count} change{'s' * (count != 1)} "
-            f"merged into {listed}. [See what I fixed](OPEN-SOURCE.md).")
+            f"merged into {listed}. [See what I fixed](https://github.com/{USER}/{USER}/blob/main/OPEN-SOURCE.md).")
 
 
 def full_page(prs, describe):
