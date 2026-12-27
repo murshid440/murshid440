@@ -1,12 +1,12 @@
 # Murshidul Haqu
 
-AI agent developer in Leicester, UK. I build AI automation that asks before it acts, and I test what agents can really do.
+AI agent developer in Leicester, UK. I build AI agents and the tools that keep them safe.
 
-**Building**
-- **My own AI assistant**, running on my own servers. It researches and drafts, and I approve anything that leaves.
-- **[Chairside](https://github.com/murshid440/chairside-empty-chair)**: drafts a reply to a barber's missed call, then waits for a person to approve it.
+### What I'm working on
+- **My own AI assistant**: runs on my own servers and handles research, drafting and daily admin.
+- **[Chairside](https://github.com/murshid440/chairside-empty-chair)**: a barbershop chair that reacts to missed calls and drafts the reply.
 
-**Contributing to**
+### Open source
 <!-- OSS:START -->
 - **[db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)**: I added masking for US and Canadian ID numbers. [3 merged](https://github.com/scalingwolf/db-aimirror-mcp/pulls?q=is%3Apr+is%3Amerged+author%3Amurshid440)
 - **[mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz)**: I made it catch leaked secrets hidden in encoded data. [1 merged](https://github.com/NAMAN-VERMA-02/mcpfuzz/pulls?q=is%3Apr+is%3Amerged+author%3Amurshid440)
