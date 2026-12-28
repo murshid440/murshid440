@@ -19,6 +19,11 @@ Tests the servers that give AI agents their tools for bugs and security holes.
 
 ## Waiting for review
 
+### [mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)
+Enterprise-ready MCP Gateway \& Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
+
+- [fix(auth0): don't accept a non-200 token response as success](https://github.com/agentic-community/mcp-gateway-registry/pull/2237)
+
 ### [todoman](https://github.com/pimutils/todoman)
 A to-do list for the command line, built on the standard calendar format.
 
