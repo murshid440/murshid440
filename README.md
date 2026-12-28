@@ -3,6 +3,7 @@
 I'm an AI agent developer in Leicester, UK. I build AI agents and the tools that keep them safe.
 
 ### What I'm working on
+- **[Ruler](https://github.com/murshid440/ruler-for-actual)**: an open source mobile interface for Actual Budget that shows what you can spend today.
 - **My own AI assistant**: runs on my own servers and handles research, drafting and daily admin.
 - **[Chairside](https://github.com/murshid440/chairside-empty-chair)**: a barbershop chair that reacts to missed calls and drafts the reply.
 
