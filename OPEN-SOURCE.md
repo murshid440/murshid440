@@ -7,6 +7,7 @@ Changes I've made to other people's projects. [Back to my profile](https://githu
 ### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
 Lets AI agents query a database safely, read-only by default.
 
+- [fix(execute\_tx): do not leak SET into later calls](https://github.com/scalingwolf/db-aimirror-mcp/pull/296), December 2026
 - [Stop CSV exports adding an apostrophe to negative numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/294), December 2026
 - [Hide international phone numbers completely instead of leaving part showing](https://github.com/scalingwolf/db-aimirror-mcp/pull/280), December 2026
 - [Hide Canadian Social Insurance numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/277), December 2026
@@ -18,6 +19,16 @@ Tests the servers that give AI agents their tools for bugs and security holes.
 - [Find leaked secrets even when they are hidden in base64 data](https://github.com/NAMAN-VERMA-02/mcpfuzz/pull/24), December 2026
 
 ## Waiting for review
+
+### [skills](https://github.com/getsentry/skills)
+Agent Skills used by the Sentry team for development.
+
+- [fix(skill-scanner): flag homoglyph characters in check\_obfuscation](https://github.com/getsentry/skills/pull/206)
+
+### [ai-support-agent](https://github.com/sentdm-examples/ai-support-agent)
+AI support agent on WhatsApp and SMS using the Sent SDK and MCP server (Python, TypeScript)
+
+- [fix(guard): block curly apostrophe action claims](https://github.com/sentdm-examples/ai-support-agent/pull/24)
 
 ### [mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)
 Enterprise-ready MCP Gateway \& Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.

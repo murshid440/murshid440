@@ -18,7 +18,7 @@ I'm an AI agent developer in Leicester, UK. I build AI agents and the tools that
 
 ### Open source
 <!-- OSS:START -->
-I contribute to tools for AI agents, with 5 changes merged into [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp) and [mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz). [See what I fixed](https://github.com/murshid440/murshid440/blob/main/OPEN-SOURCE.md).
+I contribute to tools for AI agents, with 6 changes merged into [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp) and [mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz). [See what I fixed](https://github.com/murshid440/murshid440/blob/main/OPEN-SOURCE.md).
 <!-- checked 2026-12 -->
 <!-- OSS:END -->
 
