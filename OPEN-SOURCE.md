@@ -7,12 +7,18 @@ Changes I've made to other people's projects. [Back to my profile](https://githu
 ### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
 Lets AI agents query a database safely, read-only by default.
 
+- [fix: run\_quality\_rules respects MAX\_QUERY\_COST](https://github.com/scalingwolf/db-aimirror-mcp/pull/311), December 2026
 - [Mask UK National Insurance numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/305), December 2026
 - [fix(execute\_tx): do not leak SET into later calls](https://github.com/scalingwolf/db-aimirror-mcp/pull/296), December 2026
 - [Stop CSV exports adding an apostrophe to negative numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/294), December 2026
 - [Hide international phone numbers completely instead of leaving part showing](https://github.com/scalingwolf/db-aimirror-mcp/pull/280), December 2026
 - [Hide Canadian Social Insurance numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/277), December 2026
 - [Hide US Social Security numbers written with dashes](https://github.com/scalingwolf/db-aimirror-mcp/pull/271), December 2026
+
+### [gsh-framework](https://github.com/sunilgentyala/gsh-framework)
+Open-source hunt playbooks and a policy-driven Sentinel reference framework for detecting runaway AI agents, unauthorized tool calls, behavioral drift, DNS exfiltration, and poisoned MCP tools. MITRE ATLAS mapped.
+
+- [\[docs\] Add sample benign and rogue MCP telemetry examples](https://github.com/sunilgentyala/gsh-framework/pull/31), December 2026
 
 ### [ai-support-agent](https://github.com/sentdm-examples/ai-support-agent)
 AI support agent on WhatsApp and SMS using the Sent SDK and MCP server (Python, TypeScript)
@@ -26,10 +32,18 @@ Tests the servers that give AI agents their tools for bugs and security holes.
 
 ## Waiting for review
 
-### [gsh-framework](https://github.com/sunilgentyala/gsh-framework)
-Open-source hunt playbooks and a policy-driven Sentinel reference framework for detecting runaway AI agents, unauthorized tool calls, behavioral drift, DNS exfiltration, and poisoned MCP tools. MITRE ATLAS mapped.
+### [fastagentic](https://github.com/neul-labs/fastagentic)
+Build agents with any framework. Ship them with FastAgentic.
 
-- [\[docs\] Add sample benign and rogue MCP telemetry examples](https://github.com/sunilgentyala/gsh-framework/pull/31)
+- [fix(pydanticai): restore checkpoint message history as ModelMessage objects](https://github.com/neul-labs/fastagentic/pull/165)
+
+### [apm-agent-python](https://github.com/elastic/apm-agent-python)
+- [Fix AWS ECS Fargate container ID detection](https://github.com/elastic/apm-agent-python/pull/2821)
+
+### [oauthlib](https://github.com/oauthlib/oauthlib)
+A generic, spec-compliant, thorough implementation of the OAuth request-signing logic
+
+- [ci: test built distributions before publishing](https://github.com/oauthlib/oauthlib/pull/1040)
 
 ### [skills](https://github.com/getsentry/skills)
 Agent Skills used by the Sentry team for development.
