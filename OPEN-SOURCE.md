@@ -7,6 +7,7 @@ Changes I've made to other people's projects. [Back to my profile](https://githu
 ### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
 Lets AI agents query a database safely, read-only by default.
 
+- [Hide IBAN bank account numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/319), December 2026
 - [fix: run\_quality\_rules respects MAX\_QUERY\_COST](https://github.com/scalingwolf/db-aimirror-mcp/pull/311), December 2026
 - [Mask UK National Insurance numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/305), December 2026
 - [fix(execute\_tx): do not leak SET into later calls](https://github.com/scalingwolf/db-aimirror-mcp/pull/296), December 2026
@@ -25,12 +26,22 @@ AI support agent on WhatsApp and SMS using the Sent SDK and MCP server (Python, 
 
 - [fix(guard): block curly apostrophe action claims](https://github.com/sentdm-examples/ai-support-agent/pull/24), December 2026
 
+### [mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)
+Enterprise-ready MCP Gateway \& Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
+
+- [fix(auth0): don't accept a non-200 token response as success](https://github.com/agentic-community/mcp-gateway-registry/pull/2237), December 2026
+
 ### [mcpfuzz](https://github.com/NAMAN-VERMA-02/mcpfuzz)
 Tests the servers that give AI agents their tools for bugs and security holes.
 
 - [Find leaked secrets even when they are hidden in base64 data](https://github.com/NAMAN-VERMA-02/mcpfuzz/pull/24), December 2026
 
 ## Waiting for review
+
+### [repowise](https://github.com/repowise-dev/repowise)
+More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
+
+- [test: stop OPENAI\_BASE\_URL leaking between tests](https://github.com/repowise-dev/repowise/pull/9007)
 
 ### [fastagentic](https://github.com/neul-labs/fastagentic)
 Build agents with any framework. Ship them with FastAgentic.
@@ -49,11 +60,6 @@ A generic, spec-compliant, thorough implementation of the OAuth request-signing 
 Agent Skills used by the Sentry team for development.
 
 - [fix(skill-scanner): flag homoglyph characters in check\_obfuscation](https://github.com/getsentry/skills/pull/206)
-
-### [mcp-gateway-registry](https://github.com/agentic-community/mcp-gateway-registry)
-Enterprise-ready MCP Gateway \& Registry that centralizes AI development tools with secure OAuth authentication, dynamic tool discovery, and unified access for both autonomous AI agents and AI coding assistants. Transform scattered MCP server chaos into governed, auditable tool access with Keycloak/Entra integration.
-
-- [fix(auth0): don't accept a non-200 token response as success](https://github.com/agentic-community/mcp-gateway-registry/pull/2237)
 
 ### [todoman](https://github.com/pimutils/todoman)
 A to-do list for the command line, built on the standard calendar format.
