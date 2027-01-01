@@ -7,6 +7,7 @@ Changes I've made to other people's projects. [Back to my profile](https://githu
 ### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
 Lets AI agents query a database safely, read-only by default.
 
+- [check\_sql: hint when a LIKE pattern has no wildcard](https://github.com/scalingwolf/db-aimirror-mcp/pull/326), January 2027
 - [Hide IBAN bank account numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/319), December 2026
 - [fix: run\_quality\_rules respects MAX\_QUERY\_COST](https://github.com/scalingwolf/db-aimirror-mcp/pull/311), December 2026
 - [Mask UK National Insurance numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/305), December 2026
@@ -37,6 +38,11 @@ Tests the servers that give AI agents their tools for bugs and security holes.
 - [Find leaked secrets even when they are hidden in base64 data](https://github.com/NAMAN-VERMA-02/mcpfuzz/pull/24), December 2026
 
 ## Waiting for review
+
+### [free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)
+Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter :free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models \& credits directory.
+
+- [fix(wire): fall back when an Anthropic tool\_use id is blank](https://github.com/AryanPatelx/free-model-aggregator/pull/125)
 
 ### [repowise](https://github.com/repowise-dev/repowise)
 More than a code graph - an open source index that joins your code to its past bugs, related changes, team decisions and production errors. For Claude Code, Codex, Cursor and any MCP client. Runs locally.
