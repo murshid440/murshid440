@@ -4,9 +4,15 @@ Changes I've made to other people's projects. [Back to my profile](https://githu
 
 ## Merged
 
+### [aegis-stack](https://github.com/lbedner/aegis-stack)
+Generate full-stack Python apps you can hand to an agent and still understand. FastAPI, AI agents, and a built-in control plane. Contributors and their agents welcome.
+
+- [fix: refuse bad task-history paging with 422 instead of answering wrong rows](https://github.com/lbedner/aegis-stack/pull/3043), January 2027
+
 ### [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp)
 Lets AI agents query a database safely, read-only by default.
 
+- [check\_sql: hint when whole numbers are divided](https://github.com/scalingwolf/db-aimirror-mcp/pull/330), January 2027
 - [check\_sql: hint when a LIKE pattern has no wildcard](https://github.com/scalingwolf/db-aimirror-mcp/pull/326), January 2027
 - [Hide IBAN bank account numbers](https://github.com/scalingwolf/db-aimirror-mcp/pull/319), December 2026
 - [fix: run\_quality\_rules respects MAX\_QUERY\_COST](https://github.com/scalingwolf/db-aimirror-mcp/pull/311), December 2026
@@ -39,6 +45,11 @@ Tests the servers that give AI agents their tools for bugs and security holes.
 
 ## Waiting for review
 
+### [openlibrary](https://github.com/internetarchive/openlibrary)
+One webpage for every book ever published!
+
+- [Return 404 when check-in event belongs to another work](https://github.com/internetarchive/openlibrary/pull/15639)
+
 ### [free-model-aggregator](https://github.com/AryanPatelx/free-model-aggregator)
 Zero-dependency Node.js 24 loopback proxy that translates OpenAI/Anthropic/Gemini wires and auto-fails over across free LLM tiers (OpenRouter :free, Groq, Cerebras, Gemini, Ollama) - plus a daily free models \& credits directory.
 
@@ -53,9 +64,6 @@ More than a code graph - an open source index that joins your code to its past b
 Build agents with any framework. Ship them with FastAgentic.
 
 - [fix(pydanticai): restore checkpoint message history as ModelMessage objects](https://github.com/neul-labs/fastagentic/pull/165)
-
-### [apm-agent-python](https://github.com/elastic/apm-agent-python)
-- [Fix AWS ECS Fargate container ID detection](https://github.com/elastic/apm-agent-python/pull/2821)
 
 ### [oauthlib](https://github.com/oauthlib/oauthlib)
 A generic, spec-compliant, thorough implementation of the OAuth request-signing logic

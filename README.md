@@ -18,7 +18,7 @@ I'm an AI agent developer in Leicester, UK. I build AI agents and the tools that
 
 ### Open source
 <!-- OSS:START -->
-I contribute to tools for AI agents, with 13 changes merged into [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp), [gsh-framework](https://github.com/sunilgentyala/gsh-framework), [ai-support-agent](https://github.com/sentdm-examples/ai-support-agent) and others. [See what I fixed](https://github.com/murshid440/murshid440/blob/main/OPEN-SOURCE.md).
+I contribute to tools for AI agents, with 15 changes merged into [aegis-stack](https://github.com/lbedner/aegis-stack), [db-aimirror-mcp](https://github.com/scalingwolf/db-aimirror-mcp), [gsh-framework](https://github.com/sunilgentyala/gsh-framework) and others. [See what I fixed](https://github.com/murshid440/murshid440/blob/main/OPEN-SOURCE.md).
 <!-- checked 2027-01 -->
 <!-- OSS:END -->
 
